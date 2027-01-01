@@ -38,5 +38,5 @@ if(c==='clear'){out.innerHTML='';return}if(c==='router'){say(router(a.join(' '))
 say(C[c.toLowerCase()]?C[c.toLowerCase()]():`command not found: ${esc(c)} — try <span class="k">help</span>`)}
 document.getElementById('tf').addEventListener('submit',e=>{e.preventDefault();run(inp.value);inp.value=''});
 document.querySelectorAll('.hints button').forEach(b=>b.addEventListener('click',()=>run(b.textContent)));
-function bindFilters(){document.querySelectorAll('.filters button').forEach(b=>b.addEventListener('click',()=>{const f=b.dataset.f;document.querySelectorAll('.filters button').forEach(x=>{x.classList.toggle('on',x===b);x.setAttribute('aria-pressed',x===b)});document.querySelectorAll('.card').forEach(c=>{c.hidden=!(f==='all'||c.dataset.tags.split(' ').includes(f))})}))}bindFilters();
+function bindFilters(){document.querySelectorAll('.filters button').forEach(b=>b.addEventListener('click',()=>{const f=b.dataset.f;document.querySelectorAll('.filters button').forEach(x=>{x.classList.toggle('on',x===b);x.setAttribute('aria-pressed',x===b)});document.querySelectorAll('.grid > .card-bundle, .grid > a.card').forEach(c=>{const tags=(c.dataset.tags||'').split(' ');c.hidden=!(f==='all'||tags.includes(f))})}))}bindFilters();
 say('welcome to savvysuhail.com — type <span class="k">help</span> to start.');})();
