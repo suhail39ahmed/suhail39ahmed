@@ -105,7 +105,7 @@ $ help
 
 Building under deadlines forces design clarity.
 
-- **Google Cloud AI Builder Cup 2026** (Hack2skill): [EMBER](https://github.com/suhail39ahmed/ember-fire-commander), participated as team Musketeers (4)
+- **Google Cloud AI Builder Cup 2026** (Hack2skill): [EMBER](https://github.com/suhail39ahmed/ember-fire-commander), participated as team Musketeers (4) · [Certificate of Participation](https://certificate.hack2skill.com/verify/2026H2S12GCAIBCPS-P00688)
 - **PayPal AI Hackathon 2026** (Devpost): [Agentic Procurement](https://github.com/suhail39ahmed/agentic-procurement) submitted 11 Nov
 - **Nebius x NVIDIA Global AI Hackathon** (Devpost): [LakeShift](https://github.com/suhail39ahmed/lakeshift) submitted
 - **Databricks GenAI Hackathon 2024** (team REV-Engers): RAG experiments, [notebooks on GitHub](https://github.com/suhail39ahmed/REV-Engers_Databricks_GenAI_Hackathon24)

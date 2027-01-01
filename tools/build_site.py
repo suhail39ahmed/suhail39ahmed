@@ -27,7 +27,7 @@ src=src.replace('<nav aria-label="Main">','<nav aria-label="Main">'+ava.strip().
 src=src.replace('<a class="ava" href="#top"','<a class="ava" href="/"')
 work=sec(r'<section id="work".*?</section>');hack=sec(r'<section id="hackathons">.*?</section>')
 about=sec(r'<section class="dark" id="about">.*?</section>');certs=sec(r'<section style="padding-bottom:40px">.*?</section>')
-cards=re.findall(r'<a class="card reveal".*?</a>(?=<a class="card|</div>)',work,re.S);assert len(cards)==10,len(cards)
+cards=re.findall(r'(?:<div class="card-bundle reveal"[^>]*>\s*)?<a class="card reveal".*?</a>(?:\s*<p class="card-foot">.*?</p>\s*</div>)?(?=<div class="card-bundle reveal"|<a class="card reveal"|</div>)',work,re.S);assert len(cards)==10,len(cards)
 byid={re.search(r'id="([^"]+)"',c).group(1):c for c in cards}
 recent=['ember-fire-commander','lakeshift','agentic-procurement','fraud-policy-copilot']
 gstart=work.index('<div class="grid">')+len('<div class="grid">');gend=work.index(cards[-1])+len(cards[-1])
